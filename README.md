@@ -99,7 +99,8 @@ The website is fully responsive and works on:
 
 **Ayushmaan Amba**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/ayushamba
+
 
 ---
 
