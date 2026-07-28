@@ -4,7 +4,21 @@ A modern, responsive AI SaaS landing page built using **HTML, CSS, and JavaScrip
 
 ## 📸 Preview
 
-![NovoAI Preview](assets/preview.png)
+<img width="1891" height="885" alt="image" src="https://github.com/user-attachments/assets/9c087346-27bf-4561-8aed-339fc69e7939" />
+
+<img width="1887" height="880" alt="image" src="https://github.com/user-attachments/assets/7f1ed155-ba49-43df-bdba-086a6b879382" />
+
+<img width="1918" height="903" alt="image" src="https://github.com/user-attachments/assets/96eb7f02-7064-4f42-9903-7e248b36c359" />
+
+<img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/4443dc27-49c3-4681-a931-09cb67d239e0" />
+<img width="1887" height="855" alt="image" src="https://github.com/user-attachments/assets/009861ba-2dc1-4144-8866-bb821d8c36f2" />
+
+<img width="1910" height="916" alt="image" src="https://github.com/user-attachments/assets/d9888d3a-5a4e-40e7-ad29-fb4fc45aa80d" />
+
+
+
+
+
 
 > Replace `preview.png` with a screenshot of your website.
 
